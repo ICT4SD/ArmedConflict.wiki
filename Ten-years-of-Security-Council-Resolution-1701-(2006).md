@@ -21,9 +21,15 @@ This analysis migt be possible based on the openly available Report of the Secre
 
 * Population growth (see [The Economist, Intelligence Unit](http://country.eiu.com/article.aspx?articleid=514851635&Country=Lebanon&topic=Risk&subtopic=Charts+and+tables&subsubtopic=Economic+structure&aid=1&oid=394851623))
 
+* Rural and urban population 1990-2015 (see [FAO, FAOSTAT](http://www.fao.org/faostat/en/#country/121))
+
+* Rural and urban population 2015 (see [FAO, FAOSTAT](http://www.fao.org/faostat/en/#country/121))
+
 * Total population by age group, 2014 (see [UNESCO Institute for Statistics](http://uis.unesco.org/country/lb))
 
 * Socio-economic indicators, Summary chart (see [UNESCO Institute for Statistics](http://uis.unesco.org/country/lb))
+
+* Depth of the food deficit (kcal/capita/day) 1990-2015 (see [FAO, FAOSTAT](http://www.fao.org/faostat/en/#country/121))
 
 * Number of out-of-school children (see [UNESCO Institute for Statistics](http://uis.unesco.org/country/lb))
 
@@ -31,6 +37,8 @@ This analysis migt be possible based on the openly available Report of the Secre
 
 ### Peace & security factors
 * Politically motivated, targeted assassinations and assassination attempts (see [Reports on SPM UNSCOL Office of the United Nations Special Coordinator for Lebanon, A/67/346/ADD.3 (2012), A/68/327/ADD.3 (2013), A/69/363/ADD.3 (2014)](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc))
+
+* Political stability and absence of violence/terrorism 1990-2015 (see [FAO, FAOSTAT](http://www.fao.org/faostat/en/#country/121))
 
 * Violations of the Blue Line by air, sea and land (see [Reports on SPM UNSCOL Office of the United Nations Special Coordinator for Lebanon, A/67/346/ADD.3 (2012), A/68/327/ADD.3 (2013), A/69/363/ADD.3 (2014)](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc))
 
