@@ -47,6 +47,10 @@ This analysis migt be possible based on the openly available Report of the Secre
 
 * Public debt (see [The Economist, Intelligence Unit](http://country.eiu.com/article.aspx?articleid=544851638&Country=Lebanon&topic=Risk&subtopic=Charts+and+tables&subsubtopic=Public+finances&aid=1&oid=394851623))
 
+* Rank Human Development Index (see [UNDP](http://hdr.undp.org/en/countries/profiles/LBN))
+
+* Gross national income per capita 2011 (see [UNDP](http://hdr.undp.org/en/countries/profiles/LBN))
+
 ## Open data and references
 * [Reports of the Secretary-General on the implementation of Security Council resolution 1701 (2006)](https://unscol.unmissions.org/Default.aspx?tabid=9482&language=en-US)
 * [RBB data](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc)
