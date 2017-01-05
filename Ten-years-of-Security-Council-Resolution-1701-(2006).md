@@ -1,3 +1,5 @@
+![](http://img-unifil.unmissions.org/sites/default/files/styles/full_width_image/public/field/image/689673.jpg?itok=oIIYFZPJ)
+
 Ten years of Security Council Resolution 1701 (2006)
 
 In the context of the implementation of Security Council resolution 1701 (2006), in light of the ten year mark this year.
