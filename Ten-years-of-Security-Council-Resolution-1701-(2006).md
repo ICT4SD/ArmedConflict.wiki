@@ -12,17 +12,15 @@ This analysis migt be possible based on the openly available Report of the Secre
 ## Aim
 
 ## Expected outputs
+* A clean data spreadsheet and statistics summary
+* A dashboard to visualise trends
 
-A clean data spreadsheet and statistics summary
-A dashboard to visualise trends
+## Data parameters
 
 
 ## Open data and references
-* 1701 reports: https://unscol.unmissions.org/Default.aspx?tabid=9482&language=en-US
-* RBB data on UNSCOL:http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc
-* LCRP: http://lcrp.gov.lb/
-* UNDAF 2010-2014: https://www.unfpa.org/sites/default/files/portal-document/Lebanon_UNDAF%202010-2014.pdf.pdf
-* UNDAF 2017-2020: http://reliefweb.int/report/lebanon/united-nations-strategic-framework-unsf-lebanon-2017-2020
-
-## Contact
-* [Martin Waehlisch](https://github.com/MartinWaehlisch)
+* [Reports of the Secretary-General on the implementation of Security Council resolution 1701 (2006)](https://unscol.unmissions.org/Default.aspx?tabid=9482&language=en-US)
+* [RBB data](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc)
+* [Lebanon Crisis Response Plan 2015-2016 - Year Two](http://reliefweb.int/sites/reliefweb.int/files/resources/20151223_LCRP_ENG_22Dec2015-full%20version%29_s.pdf)
+* [UNDAF 2010-2014](https://www.unfpa.org/sites/default/files/portal-document/Lebanon_UNDAF%202010-2014.pdf.pdf)
+* [UNDAF 2017-2020](http://reliefweb.int/report/lebanon/united-nations-strategic-framework-unsf-lebanon-2017-2020)
