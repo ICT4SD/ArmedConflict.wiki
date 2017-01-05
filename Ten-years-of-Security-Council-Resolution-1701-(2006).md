@@ -21,6 +21,12 @@ This analysis migt be possible based on the openly available Report of the Secre
 
 * Population growth (see [The Economist, Intelligence Unit](http://country.eiu.com/article.aspx?articleid=514851635&Country=Lebanon&topic=Risk&subtopic=Charts+and+tables&subsubtopic=Economic+structure&aid=1&oid=394851623))
 
+* Total population by age group, 2014 (see [UNESCO Institute for Statistics](http://uis.unesco.org/country/lb))
+
+* Socio-economic indicators, Summary chart (see [UNESCO Institute for Statistics](http://uis.unesco.org/country/lb))
+
+* Number of out-of-school children (see [UNESCO Institute for Statistics](http://uis.unesco.org/country/lb))
+
 * Overall humanitarian contributions per year 2011-2015 (see [Lebanon Crisis Response Plan 2015-2016, page 6](http://reliefweb.int/sites/reliefweb.int/files/resources/20151223_LCRP_ENG_22Dec2015-full%20version%29_s.pdf))
 
 ### Peace & security factors
