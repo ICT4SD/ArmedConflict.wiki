@@ -16,7 +16,13 @@ This analysis migt be possible based on the openly available Report of the Secre
 * A dashboard to visualise trends
 
 ## Data parameters
+* Syrians registered with UNHCR as refugees ([UNHCR Syria Regional Refugee Response Inter-agency Information Sharing Portal](https://data.unhcr.org/syrianrefugees/country.php?id=122))
 
+- Vulnerable localities in Lebanon (see UNICEF maps)
+- Overall humanitarian contributions per year 2011-2015 (see Lebanon Crisis Response Plan 2015-2016, page 6)
+- Overall poverty rate
+- Number of Blue Line violations
+- Terrorist attacks
 
 ## Open data and references
 * [Reports of the Secretary-General on the implementation of Security Council resolution 1701 (2006)](https://unscol.unmissions.org/Default.aspx?tabid=9482&language=en-US)
