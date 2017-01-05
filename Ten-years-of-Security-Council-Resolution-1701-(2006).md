@@ -18,15 +18,17 @@ This analysis migt be possible based on the openly available Report of the Secre
 ## Data parameters
 * Syrians registered with UNHCR as refugees (see [UNHCR Syria Regional Refugee Response Inter-agency Information Sharing Portal](https://data.unhcr.org/syrianrefugees/country.php?id=122))
 
+* Population growth (see [The Economist, Intelligence Unit](http://country.eiu.com/article.aspx?articleid=514851635&Country=Lebanon&topic=Risk&subtopic=Charts+and+tables&subsubtopic=Economic+structure&aid=1&oid=394851623))
+
 * Politically motivated, targeted assassinations and assassination attempts (see [Reports on SPM UNSCOL Office of the United Nations Special Coordinator for Lebanon, A/67/346/ADD.3 (2012), A/68/327/ADD.3 (2013), A/69/363/ADD.3 (2014)](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc))
 
 * Violations of the Blue Line by air, sea and land (see [Reports on SPM UNSCOL Office of the United Nations Special Coordinator for Lebanon, A/67/346/ADD.3 (2012), A/68/327/ADD.3 (2013), A/69/363/ADD.3 (2014)](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc))
 
-- Vulnerable localities in Lebanon (see UNICEF maps)
-- Overall humanitarian contributions per year 2011-2015 (see Lebanon Crisis Response Plan 2015-2016, page 6)
-- Overall poverty rate
+* GDP development (see [World Bank](http://data.worldbank.org/country/lebanon))
 
-- Terrorist attacks
+* Overall humanitarian contributions per year 2011-2015 (see [Lebanon Crisis Response Plan 2015-2016, page 6](http://reliefweb.int/sites/reliefweb.int/files/resources/20151223_LCRP_ENG_22Dec2015-full%20version%29_s.pdf))
+
+* Public debt (see [The Economist, Intelligence Unit](http://country.eiu.com/article.aspx?articleid=544851638&Country=Lebanon&topic=Risk&subtopic=Charts+and+tables&subsubtopic=Public+finances&aid=1&oid=394851623))
 
 ## Open data and references
 * [Reports of the Secretary-General on the implementation of Security Council resolution 1701 (2006)](https://unscol.unmissions.org/Default.aspx?tabid=9482&language=en-US)
