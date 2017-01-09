@@ -17,9 +17,9 @@ This analysis migt be possible based on the openly available Report of the Secre
 
 ## Data parameters
 ### Humanitarian and social aspects
-* Syrians registered with UNHCR as refugees (see [UNHCR Syria Regional Refugee Response Inter-agency Information Sharing Portal](https://data.unhcr.org/syrianrefugees/country.php?id=122))
+* Syrians registered with UNHCR as refugees 2012-2017 (see [UNHCR Syria Regional Refugee Response Inter-agency Information Sharing Portal](https://data.unhcr.org/syrianrefugees/country.php?id=122))
 
-* Population growth (see [The Economist, Intelligence Unit](http://country.eiu.com/article.aspx?articleid=514851635&Country=Lebanon&topic=Risk&subtopic=Charts+and+tables&subsubtopic=Economic+structure&aid=1&oid=394851623))
+* Population growth 2012-2017 (see [The Economist, Intelligence Unit](http://country.eiu.com/article.aspx?articleid=514851635&Country=Lebanon&topic=Risk&subtopic=Charts+and+tables&subsubtopic=Economic+structure&aid=1&oid=394851623))
 
 * Rural and urban population 1990-2015 (see [FAO, FAOSTAT](http://www.fao.org/faostat/en/#country/121))
 
