@@ -36,6 +36,8 @@ This analysis migt be possible based on the openly available Report of the Secre
 * Overall humanitarian contributions per year 2011-2015 (see [Lebanon Crisis Response Plan 2015-2016, page 6](http://reliefweb.int/sites/reliefweb.int/files/resources/20151223_LCRP_ENG_22Dec2015-full%20version%29_s.pdf))
 
 ### Peace & security factors
+* Fragile States Index 2005-2016, Total (see [Fund for Peace Index](http://fsi.fundforpeace.org/rankings-2005-sortable))
+
 * Politically motivated, targeted assassinations and assassination attempts (see [Reports on SPM UNSCOL Office of the United Nations Special Coordinator for Lebanon, A/67/346/ADD.3 (2012), A/68/327/ADD.3 (2013), A/69/363/ADD.3 (2014)](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc))
 
 * Political stability and absence of violence/terrorism 1990-2015 (see [FAO, FAOSTAT](http://www.fao.org/faostat/en/#country/121))
