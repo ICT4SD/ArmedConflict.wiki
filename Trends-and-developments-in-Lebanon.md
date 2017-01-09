@@ -1,19 +1,18 @@
 ![](http://img-unifil.unmissions.org/sites/default/files/styles/full_width_image/public/field/image/689673.jpg?itok=oIIYFZPJ)
 
-# Trends and developments in Lebanon: Ten years of Security Council Resolution 1701 (2006) and Beyond
+# Trends and developments in Lebanon: Political stability, economic paramters and humanitarian effects
 
 ## Context
-In the context of the implementation of Security Council resolution 1701 (2006), in light of the ten year mark this year.
 
-The aim of that exercise would be to quantify if relative calm prevails in the South of Lebanon following the 2006 war, while growing humanitarian and development needs exists throughout the country in light of the armed conflict in Syria next door.
-
-This analysis migt be possible based on the openly available Report of the Secretary-General on Security Council resolution 1701 (e.g. Blue Line violations, terrorism incidents, number of refugees from Syria, Palestinian refugees, volume of humanitarian aid, etc.), RBB reports (National Dialogue sessions, etc.) and UNDAFs/LCRPs (see below).
+Lebanon remains a country impacted by internal and external conflict.  The continuing war in Syria continues to impact on peace and security in Lebanon, including its economic fallout.  Although relative calm has prevailed in the South of Lebanon following the 2006 war, growing humanitarian and development needs have emerged throughout the country in light of the armed conflict next door.
 
 ## Aim
 
+The aim of this exercise is to quantify the fragility of Lebanon's stability based on publicly available data.  The objective is to create an interactive dashboard that provides a snapshot of recent trends and developments.  The purpose is to dissect political, security, social, humanitarian and economic layers to better forecast conflict potential based on past patterns.
+
 ## Expected outputs
-* A clean data spreadsheet and statistics summary
-* A dashboard to visualise trends
+* A clean data spreadsheet and statistics summary (see data parameters below)
+* A dashboard to visualize trends
 
 ## Data parameters
 ### Humanitarian and social aspects
