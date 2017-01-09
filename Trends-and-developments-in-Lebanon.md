@@ -38,6 +38,10 @@ This analysis migt be possible based on the openly available Report of the Secre
 ### Peace & security factors
 * Fragile States Index 2005-2016, Total (see [Fund for Peace Index](http://fsi.fundforpeace.org/rankings-2005-sortable))
 
+* Global Peace Index 2008-2016 (see [Vision of Humanity](http://www.visionofhumanity.org/#page/indexes/global-peace-index/2008/LBN/OVER)): i. GPI Score, ii. Country Rank out of total, iii. Combined Major Factors (Militarisation, Society & Security, Domestic & Int. Conflict)
+
+* Number of deaths 1989-2015 (see [Uppsala Conflict Data Program](http://ucdp.uu.se/#country/660))
+
 * Politically motivated, targeted assassinations and assassination attempts (see [Reports on SPM UNSCOL Office of the United Nations Special Coordinator for Lebanon, A/67/346/ADD.3 (2012), A/68/327/ADD.3 (2013), A/69/363/ADD.3 (2014)](http://www.un.org/ga/acabq/documents/all/804?order=title&sort=asc))
 
 * Political stability and absence of violence/terrorism 1990-2015 (see [FAO, FAOSTAT](http://www.fao.org/faostat/en/#country/121))
