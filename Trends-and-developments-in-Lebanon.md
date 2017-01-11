@@ -6,6 +6,8 @@
 
 Lebanon remains a country impacted by internal and external conflict.  The continuing war in Syria continues to cause effects for peace and security in Lebanon.  Although relative calm has prevailed in the South of Lebanon following the 2006 war, growing humanitarian and development needs have emerged throughout the country in light of the armed conflict next door.  Geopolitical and socio-economic factors are additional aspects for Lebanon's stability.
 
+![](https://eyeontheeast.files.wordpress.com/2014/05/syrian-refugees-in-lebanon-unhcr.png?w=640&h=452)
+
 ## Aim
 
 The aim of this exercise is to quantify the fragility of Lebanon's stability based on publicly available data.  The objective is to create an interactive dashboard that provides a snapshot of recent trends and developments.  The purpose is to dissect political, security, social, humanitarian and economic layers to better forecast conflict potential based on past patterns.
