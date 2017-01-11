@@ -18,6 +18,8 @@ The aim of this exercise is to quantify the fragility of Lebanon's stability bas
 * A clean data spreadsheet and statistics summary (see data parameters below)
 * A dashboard to visualize trends
 
+![](https://s-media-cache-ak0.pinimg.com/originals/55/8a/ec/558aec5b907c39cc930842926ff0dc6a.jpg)
+
 ## Data parameters
 ### Humanitarian and social aspects
 * Syrians registered with UNHCR as refugees 2012-2017 (see [UNHCR Syria Regional Refugee Response Inter-agency Information Sharing Portal](https://data.unhcr.org/syrianrefugees/country.php?id=122))
