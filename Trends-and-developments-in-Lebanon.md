@@ -4,7 +4,7 @@
 
 ## Context
 
-Lebanon remains a country impacted by internal and external conflict.  The continuing war in Syria continues to impact on peace and security in Lebanon, including its economic fallout.  Although relative calm has prevailed in the South of Lebanon following the 2006 war, growing humanitarian and development needs have emerged throughout the country in light of the armed conflict next door.
+Lebanon remains a country impacted by internal and external conflict.  The continuing war in Syria continues to cause effects for peace and security in Lebanon.  Although relative calm has prevailed in the South of Lebanon following the 2006 war, growing humanitarian and development needs have emerged throughout the country in light of the armed conflict next door.  Geopolitical and socio-economic factors are additional aspects for Lebanon's stability.
 
 ## Aim
 
