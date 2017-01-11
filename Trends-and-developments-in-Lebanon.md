@@ -8,6 +8,8 @@ Lebanon remains a country impacted by internal and external conflict.  The conti
 
 ![](https://eyeontheeast.files.wordpress.com/2014/05/syrian-refugees-in-lebanon-unhcr.png?w=640&h=452)
 
+![](http://img-unifil.unmissions.org/sites/default/files/styles/2_columns/public/map_apr2015.jpg?itok=sCM-WXEE)
+
 ## Aim
 
 The aim of this exercise is to quantify the fragility of Lebanon's stability based on publicly available data.  The objective is to create an interactive dashboard that provides a snapshot of recent trends and developments.  The purpose is to dissect political, security, social, humanitarian and economic layers to better forecast conflict potential based on past patterns.
