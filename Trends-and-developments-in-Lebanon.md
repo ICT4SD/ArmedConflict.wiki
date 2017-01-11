@@ -16,7 +16,7 @@ The aim of this exercise is to quantify the fragility of Lebanon's stability bas
 
 ## Expected outputs
 * A clean data spreadsheet and statistics summary (see data parameters below)
-* A dashboard to visualize trends
+* A dashboard to visualize trends (see [Fragile States Index, Fund for Peace](http://fsi.fundforpeace.org/2015-lebanon))
 
 ![](https://s-media-cache-ak0.pinimg.com/originals/55/8a/ec/558aec5b907c39cc930842926ff0dc6a.jpg)
 
